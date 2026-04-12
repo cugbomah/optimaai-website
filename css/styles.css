@@ -31,7 +31,7 @@
   --shadow-card: 0 4px 24px rgba(0,0,0,0.35);
   --shadow-glow: 0 0 40px rgba(14,165,233,0.15);
 
-  --nav-height: 72px;
+  --nav-height: 88px;
 
   --transition: 0.25s cubic-bezier(0.4,0,0.2,1);
 }
@@ -174,15 +174,27 @@ p { color: var(--color-text); }
 }
 
 .nav__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.nav__logo .logo-icon {
+  flex-shrink: 0;
+  margin-bottom: 1px;
+}
+
+.nav__logo .logo-text {
   font-family: 'Syne', sans-serif;
   font-weight: 800;
   font-size: 1.5rem;
   letter-spacing: -0.02em;
   color: var(--color-white);
-  flex-shrink: 0;
 }
 
-.nav__logo span {
+.nav__logo .logo-ai {
   color: var(--color-primary);
 }
 
@@ -797,7 +809,12 @@ p { color: var(--color-text); }
   width: 100%;
   height: 300px;
   object-fit: cover;
-  object-position: top;
+  object-position: center top;
+}
+
+.team-card__img--ana {
+  object-position: top center;
+  height: 320px;
 }
 
 .team-card__body {
