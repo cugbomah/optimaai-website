@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\Users\\\\chris\\\\Documents\\\\Projects\\\\OptimaAI\\\\website:*)",
+      "Bash(dir \"C:\\\\Users\\\\chris\\\\Documents\\\\Projects\\\\OptimaAI\\\\website\")",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(mkdir -p \"C:/Users/chris/Documents/Projects/OptimaAI/website/css\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/js\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/images\")",
+      "Bash(cp \"C:/Users/chris/Downloads/Ana_Aviles.jpg\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/images/\")",
+      "Bash(cp \"C:/Users/chris/Downloads/Chris_Ugbomah.jpg\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/images/\")",
+      "Bash(npx --version)",
+      "Bash(npx serve:*)",
+      "Bash(curl:*)",
+      "Bash(docker build:*)",
+      "Bash(docker run:*)",
+      "Bash(docker stop:*)",
+      "Bash(docker rm:*)",
+      "Bash(docker push:*)",
+      "Bash(docker login:*)",
+      "Bash(grep -rn \"nav__logo.*OPTIMA\\\\|OPTIMA<span>AI</span>\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/\"*.html)",
+      "Bash(grep -rn \"footer__logo\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/\"*.html)",
+      "Bash(docker logout:*)"
+    ]
+  }
+}
