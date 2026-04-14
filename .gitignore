@@ -9,3 +9,7 @@ Thumbs.db
 # Local dev
 node_modules/
 .env
+
+# Build / packaging artefacts (Docker tarballs, etc.)
+*.tar.gz
+*.zip
