@@ -175,6 +175,7 @@ p { color: var(--color-text); }
 
 .nav__logo {
   display: inline-flex;
+  margin-right: auto;
   align-items: center;
   gap: 3px;
   flex-shrink: 0;
@@ -202,6 +203,7 @@ p { color: var(--color-text); }
   display: flex;
   align-items: center;
   gap: 2rem;
+  margin-left: 3rem;
 }
 
 .nav__links a {
@@ -260,6 +262,7 @@ p { color: var(--color-text); }
 
 /* Mobile Drawer */
 .nav__mobile {
+  margin-top: 1.5rem;
   display: none;
   position: fixed;
   top: var(--nav-height);
@@ -471,7 +474,8 @@ p { color: var(--color-text); }
    HOME — Hero
    ============================================================ */
 .hero {
-  padding-block: clamp(5rem, 10vw, 8rem);
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+  padding-bottom: clamp(5rem, 10vw, 8rem);
   position: relative;
   overflow: hidden;
 }
@@ -500,7 +504,7 @@ p { color: var(--color-text); }
 
 .hero__grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 2fr 1fr;
   gap: 4rem;
   align-items: center;
   position: relative;
