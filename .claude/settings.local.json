@@ -18,7 +18,9 @@
       "Bash(docker login:*)",
       "Bash(grep -rn \"nav__logo.*OPTIMA\\\\|OPTIMA<span>AI</span>\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/\"*.html)",
       "Bash(grep -rn \"footer__logo\" \"C:/Users/chris/Documents/Projects/OptimaAI/website/\"*.html)",
-      "Bash(docker logout:*)"
+      "Bash(docker logout:*)",
+      "Bash(grep -n \"color:#0a\\\\|color:#11\\\\|color:#1f\\\\|background:#0a\\\\|background:#11\\\\|var\\(--color-white\\).*color\\\\|color:var\\(--color-white\\)\" \"C:\\\\Users\\\\chris\\\\Documents\\\\Projects\\\\OptimaAI\\\\website\"/*.html)",
+      "Bash(node:*)"
     ]
   }
 }
