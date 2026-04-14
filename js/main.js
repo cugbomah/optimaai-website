@@ -240,6 +240,28 @@
     });
   }
 
+  /* ─── THEME TOGGLE ──────────────────────────────────── */
+  function initThemeToggle() {
+    var html = document.documentElement;
+    var buttons = $$('.theme-toggle');
+    if (!buttons.length) return;
+
+    // Restore saved preference (default is dark)
+    var saved = localStorage.getItem('optimaai_theme');
+    if (saved === 'light') {
+      html.setAttribute('data-theme', 'light');
+    }
+
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var current = html.getAttribute('data-theme');
+        var next = current === 'light' ? 'dark' : 'light';
+        html.setAttribute('data-theme', next);
+        localStorage.setItem('optimaai_theme', next);
+      });
+    });
+  }
+
   /* ─── CONTACT FORM FEEDBACK ──────────────────────────── */
   function initContactForm() {
     var form = $('.contact-form');
@@ -277,6 +299,7 @@
 
   /* ─── INIT ───────────────────────────────────────────── */
   document.addEventListener('DOMContentLoaded', function () {
+    initThemeToggle();
     initNav();
     initMobileMenu();
     initScrollAnimations();

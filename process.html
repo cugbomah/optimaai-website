@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -40,6 +40,12 @@
           <a href="contact.html">Contact</a>
           <a href="contact.html" class="nav__cta">Book a Free Consultation</a>
         </nav>
+        <button class="theme-toggle" aria-label="Toggle colour theme">
+          <!-- Sun icon: visible in dark mode -->
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <!-- Moon icon: visible in light mode -->
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
         <button class="nav__hamburger" aria-label="Open navigation menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -54,6 +60,10 @@
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
     <a href="contact.html" class="nav__cta">Book a Free Consultation</a>
+    <button class="theme-toggle" aria-label="Toggle colour theme">
+      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
   </nav>
 
   <main id="main-content">
@@ -82,7 +92,7 @@
             <p style="font-size:0.85rem;color:var(--color-muted);">Clear roadmap and scope — approved by you before we build</p>
           </div>
           <div style="padding:1.75rem 1.25rem;background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);">
-            <div style="font-family:'Syne',sans-serif;font-size:2.5rem;font-weight:800;color:#a78bfa;line-height:1;margin-bottom:0.5rem;">03</div>
+            <div style="font-family:'Syne',sans-serif;font-size:2.5rem;font-weight:800;color:var(--color-accent-purple);line-height:1;margin-bottom:0.5rem;">03</div>
             <h3 style="font-size:1rem;margin-bottom:0.4rem;">Build &amp; Integration</h3>
             <p style="font-size:0.85rem;color:var(--color-muted);">Iterative delivery, fully integrated with your existing tools</p>
           </div>
@@ -156,11 +166,11 @@
                 We test thoroughly before go-live, train your team on the new tools, and provide a support period after launch to make sure everything is running smoothly and your team is confident.
               </p>
               <div style="margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:0.5rem;">
-                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.2);border-radius:100px;color:#a78bfa;">Agile build cycles</span>
-                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.2);border-radius:100px;color:#a78bfa;">System integration</span>
-                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.2);border-radius:100px;color:#a78bfa;">Quality testing</span>
-                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.2);border-radius:100px;color:#a78bfa;">Staff training</span>
-                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.2);border-radius:100px;color:#a78bfa;">Post-launch support</span>
+                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.2);border-radius:100px;color:var(--color-accent-purple);">Agile build cycles</span>
+                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.2);border-radius:100px;color:var(--color-accent-purple);">System integration</span>
+                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.2);border-radius:100px;color:var(--color-accent-purple);">Quality testing</span>
+                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.2);border-radius:100px;color:var(--color-accent-purple);">Staff training</span>
+                <span style="font-size:0.78rem;padding:0.3rem 0.8rem;background:rgba(124,58,237,0.08);border:1px solid rgba(124,58,237,0.2);border-radius:100px;color:var(--color-accent-purple);">Post-launch support</span>
               </div>
             </div>
           </div>
